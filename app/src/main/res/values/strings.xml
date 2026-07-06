@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vyona</string>
+    <string name="lyrics_not_found">Lyrics not found</string>
+    <string name="search_lyrics_online_prompt">Search lyrics online?</string>
+    <string name="fetch_lyrics_show_options_title">Lyrics Options</string>
+    <string name="fetch_lyrics_show_options_subtitle">Choose how to fetch lyrics</string>
+    <string name="search">Search</string>
+    <string name="import_file">Import File</string>
+    <string name="cancel">Cancel</string>
+    <string name="searching_lyrics">Searching lyrics...</string>
+    <string name="found_n_matches_format">Found %d matches</string>
+    <string name="lyrics_provided_by">Lyrics provided by</string>
+    <string name="lrclib_uri">https://lrclib.net</string>
+    <string name="lyrics_synced_badge">Synced</string>
+    <string name="presentation_batch_g_list_song_artist_album">%1$s - %2$s</string>
+    <string name="lyrics_custom_search_hint">Enter song title and artist to search manually</string>
+    <string name="song_field_title">Title</string>
+    <string name="song_field_artist_optional">Artist (Optional)</string>
+    <string name="error">Error</string>
+    <string name="ok">OK</string>
+    <string name="previous_track">Previous</string>
+    <string name="next_track">Next</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_play">Play</string>
+    <string name="cd_album_art_for_title">Album art for %1$s</string>
+</resources>
